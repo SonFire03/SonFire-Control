@@ -26,6 +26,9 @@
   <string name="shortcuts_note">"Auf dem PC erkannte Anwendungen. Durch Drücken von wird das Programm in der Linux-Sitzung des Agenten gestartet."</string>
   <string name="no_shortcuts">"Keine kompatiblen Verknüpfungen erkannt."</string>
   <string name="offline">"PC nicht erreichbar. Überprüfen Sie das Kabel und den Agenten und führen Sie bei Bedarf eine erneute Kopplung durch."</string>
+  <string name="pairing_confirm_title">Kopplung erlauben?</string>
+  <string name="pairing_confirm_body">Nur bestätigen, wenn du gerade deinen vertrauenswürdigen PC per USB verbunden und SonFire Control gestartet hast.</string>
+  <string name="pairing_confirm_accept">Koppeln</string>
   <string name="pairing_invalid">"Ungültige Kopplung. Starten Sie die Verbindung über den Agenten auf Ihrem PC neu."</string>
   <string name="command_failed">"Der Befehl war nicht erfolgreich. Überprüfen Sie die Verbindung und die auf dem PC verfügbaren Tools."</string>
   <string name="command_ok">"Befehl an PC gesendet."</string>

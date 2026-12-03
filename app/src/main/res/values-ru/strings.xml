@@ -26,6 +26,9 @@
   <string name="shortcuts_note">"Приложения обнаружены на ПК. Нажатие запускает программу в сеансе Linux агента."</string>
   <string name="no_shortcuts">"Совместимые ярлыки не обнаружены."</string>
   <string name="offline">"ПК недоступен. Проверьте кабель и агент, затем при необходимости выполните повторное сопряжение."</string>
+  <string name="pairing_confirm_title">Разрешить сопряжение?</string>
+  <string name="pairing_confirm_body">Подтвердите, только если вы только что подключили доверенный компьютер по USB и запустили SonFire Control.</string>
+  <string name="pairing_confirm_accept">Подключить</string>
   <string name="pairing_invalid">"Неверное сопряжение. Перезапустите соединение с агентом на вашем ПК."</string>
   <string name="command_failed">"Команда не увенчалась успехом. Проверьте подключение и инструменты, доступные на ПК."</string>
   <string name="command_ok">"Команда отправлена ​​на ПК."</string>

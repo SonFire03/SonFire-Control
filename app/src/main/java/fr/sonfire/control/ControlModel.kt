@@ -36,7 +36,12 @@ internal class RequestFailure(val status: Int) : Exception()
 internal class Session(token: String, certificate: String, port: Int) {
     private val token = ControlPolicy.token(token)
     private val port = ControlPolicy.port(port)
+    private val pairedCertificate = certificate
     private val tls: SSLContext
+
+    fun matches(token: String, certificate: String, port: Int): Boolean =
+        this.token == token && pairedCertificate == certificate && this.port == port
+
     init {
         require(certificate.length in 100..8192)
         val cert = CertificateFactory.getInstance("X.509").generateCertificate(
@@ -149,7 +154,8 @@ internal data class MonitorSample(val time: Long, val cpu: Int?, val gpu: Int?, 
 
 internal data class ControlState(val paired: Boolean = false, val online: Boolean = false, val snapshot: Snapshot? = null,
     val history: List<Int> = emptyList(), val busy: Boolean = false, val message: Int? = null,
-    val keepAwake: Boolean = true, val samples: List<MonitorSample> = emptyList())
+    val keepAwake: Boolean = true, val samples: List<MonitorSample> = emptyList(),
+    val pairingConfirmationRequired: Boolean = false)
 
 internal class ControlModel(application: Application, storeName: String) : AndroidViewModel(application) {
     constructor(application: Application) : this(application, "control-ui")
@@ -158,19 +164,42 @@ internal class ControlModel(application: Application, storeName: String) : Andro
     private val mutable = MutableStateFlow(emptyState())
     val state = mutable.asStateFlow()
     private var session: Session? = null
+    private val pairingApproval = PairingApproval<Session>()
     private var polling: Job? = null
     private var action: Job? = null
     private var foreground = false
 
     fun pair(intent: Intent) {
         if (!intent.hasExtra("token")) return
-        disconnect()
         try {
-            session = Session(intent.getStringExtra("token").orEmpty(), intent.getStringExtra("certificate").orEmpty(), intent.getIntExtra("port", 18765))
-            mutable.value = emptyState().copy(paired = true)
-            if (foreground) start()
-        } catch (_: Exception) { mutable.value = emptyState().copy(message = R.string.pairing_invalid) }
-        finally { intent.removeExtra("token"); intent.removeExtra("certificate") }
+            if (mutable.value.pairingConfirmationRequired) return
+            val token = intent.getStringExtra("token").orEmpty()
+            val certificate = intent.getStringExtra("certificate").orEmpty()
+            val port = intent.getIntExtra("port", 18765)
+            if (session?.matches(token, certificate, port) == true) return
+            if (pairingApproval.offer(Session(token, certificate, port))) {
+                mutable.value = mutable.value.copy(pairingConfirmationRequired = true)
+            }
+        } catch (_: Exception) {
+            if (session == null) mutable.value = mutable.value.copy(message = R.string.pairing_invalid)
+        } finally {
+            intent.removeExtra("token")
+            intent.removeExtra("certificate")
+            intent.removeExtra("port")
+        }
+    }
+
+    fun acceptPairing() {
+        val candidate = pairingApproval.accept() ?: return
+        disconnect()
+        session = candidate
+        mutable.value = emptyState().copy(paired = true)
+        if (foreground) start()
+    }
+
+    fun rejectPairing() {
+        pairingApproval.reject()
+        mutable.value = mutable.value.copy(pairingConfirmationRequired = false)
     }
     fun start() {
         foreground = true
@@ -194,6 +223,7 @@ internal class ControlModel(application: Application, storeName: String) : Andro
     fun reconnect() { stop(); start() }
     fun stop() { foreground = false; polling?.cancel(); polling = null; mutable.value = mutable.value.copy(online = false) }
     fun disconnect() {
+        pairingApproval.reject()
         polling?.cancel(); polling = null; action?.cancel(); action = null; session = null
         mutable.value = emptyState()
     }

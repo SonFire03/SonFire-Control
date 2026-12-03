@@ -13,6 +13,12 @@ import kotlinx.coroutines.launch
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.viewModels
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.res.stringResource
 
 class MainActivity : ComponentActivity() {
     override fun attachBaseContext(base: android.content.Context) {
@@ -77,7 +83,27 @@ class MainActivity : ComponentActivity() {
             }
         }
         setContent {
-            ControlTheme { Dashboard(model) }
+            ControlTheme {
+                val state by model.state.collectAsState()
+                Dashboard(model)
+                if (state.pairingConfirmationRequired) {
+                    AlertDialog(
+                        onDismissRequest = model::rejectPairing,
+                        title = { Text(stringResource(R.string.pairing_confirm_title)) },
+                        text = { Text(stringResource(R.string.pairing_confirm_body)) },
+                        confirmButton = {
+                            TextButton(onClick = model::acceptPairing) {
+                                Text(stringResource(R.string.pairing_confirm_accept))
+                            }
+                        },
+                        dismissButton = {
+                            TextButton(onClick = model::rejectPairing) {
+                                Text(stringResource(R.string.cancel))
+                            }
+                        },
+                    )
+                }
+            }
         }
     }
     override fun onNewIntent(intent: Intent) { super.onNewIntent(intent); setIntent(intent); model.pair(intent) }

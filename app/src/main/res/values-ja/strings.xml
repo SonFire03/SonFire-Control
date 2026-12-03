@@ -26,6 +26,9 @@
   <string name="shortcuts_note">"PC 上で検出されたアプリケーション。押すと、エージェントの Linux セッションでプログラムが起動します。"</string>
   <string name="no_shortcuts">"互換性のあるショートカットが検出されませんでした。"</string>
   <string name="offline">"PC にアクセスできません。ケーブルとエージェントを確認し、必要に応じて再ペアリングします。"</string>
+  <string name="pairing_confirm_title">ペアリングを許可しますか？</string>
+  <string name="pairing_confirm_body">信頼できるPCをUSBで接続し、SonFire Controlを起動した直後の場合にのみ許可してください。</string>
+  <string name="pairing_confirm_accept">ペアリング</string>
   <string name="pairing_invalid">"無効なペアリングです。 PC 上のエージェントから接続を再開します。"</string>
   <string name="command_failed">"コマンドは成功しませんでした。接続と PC で利用可能なツールを確認してください。"</string>
   <string name="command_ok">"コマンドがPCに送信されました。"</string>

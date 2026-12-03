@@ -26,6 +26,9 @@
   <string name="shortcuts_note">"Applications detected on the PC. Pressing launches the program in the agent's Linux session."</string>
   <string name="no_shortcuts">"No compatible shortcuts detected."</string>
   <string name="offline">"PC inaccessible. Check the cable and agent, then re-pair if necessary."</string>
+  <string name="pairing_confirm_title">Allow pairing?</string>
+  <string name="pairing_confirm_body">Accept only if you just connected your trusted PC over USB and started SonFire Control.</string>
+  <string name="pairing_confirm_accept">Pair</string>
   <string name="pairing_invalid">"Invalid pairing. Restart the connection from the agent on your PC."</string>
   <string name="command_failed">"The command was not successful. Check the connection and tools available on the PC."</string>
   <string name="command_ok">"Command sent to PC."</string>

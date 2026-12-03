@@ -26,6 +26,9 @@
   <string name="shortcuts_note">Applications détectées sur le PC. Un appui lance le programme dans la session Linux de l’agent.</string>
   <string name="no_shortcuts">Aucun raccourci compatible détecté.</string>
   <string name="offline">PC inaccessible. Vérifiez le câble et l’agent, puis réappairez si nécessaire.</string>
+  <string name="pairing_confirm_title">Autoriser l’appairage ?</string>
+  <string name="pairing_confirm_body">Acceptez uniquement si vous venez de brancher votre PC de confiance en USB et de lancer SonFire Control.</string>
+  <string name="pairing_confirm_accept">Appairer</string>
   <string name="pairing_invalid">Appairage invalide. Relancez la connexion depuis l’agent sur votre PC.</string>
   <string name="command_failed">La commande n’a pas abouti. Vérifiez la connexion et les outils disponibles sur le PC.</string>
   <string name="command_ok">Commande envoyée au PC.</string>

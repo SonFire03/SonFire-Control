@@ -26,6 +26,9 @@
   <string name="shortcuts_note">"Aplicaciones detectadas en la PC. Al presionar se inicia el programa en la sesión de Linux del agente."</string>
   <string name="no_shortcuts">"No se detectaron atajos compatibles."</string>
   <string name="offline">"PC inaccesible. Verifique el cable y el agente, luego vuelva a emparejarlos si es necesario."</string>
+  <string name="pairing_confirm_title">¿Permitir el emparejamiento?</string>
+  <string name="pairing_confirm_body">Acepta solo si acabas de conectar tu PC de confianza por USB y has iniciado SonFire Control.</string>
+  <string name="pairing_confirm_accept">Emparejar</string>
   <string name="pairing_invalid">"Emparejamiento no válido. Reinicie la conexión desde el agente en su PC."</string>
   <string name="command_failed">"El comando no tuvo éxito. Verifique la conexión y las herramientas disponibles en la PC."</string>
   <string name="command_ok">"Comando enviado a la PC."</string>

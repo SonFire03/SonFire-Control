@@ -100,7 +100,7 @@ cd $HOME/projects/recuplink/sonfire-control
 ./run.sh
 ```
 
-L’agent sélectionne un unique téléphone USB autorisé, crée une redirection ADB et ouvre l’application avec un jeton temporaire et son certificat TLS. Aucun code ou cookie à envoyer à un tiers. Avec plusieurs appareils : `./run.sh --serial NUMERO_USB`. Déverrouiller le téléphone pour voir le tableau de bord.
+L’agent sélectionne un unique téléphone USB autorisé, crée une redirection ADB et ouvre l’application avec un jeton temporaire et son certificat TLS. Le premier appairage et tout changement d’identifiants doivent être confirmés sur le téléphone. N’acceptez que si vous venez de lancer l’agent sur votre PC de confiance. Une reconnexion avec les mêmes identifiants n’affiche pas de nouvelle demande. Aucun code ou cookie à envoyer à un tiers. Avec plusieurs appareils : `./run.sh --serial NUMERO_USB`. Déverrouiller le téléphone pour voir le tableau de bord.
 
 Gardez le terminal de l’agent ouvert. Après une reconnexion du câble, appuyez sur Entrée dans ce terminal pour recréer la redirection et réappairer. Ctrl+C arrête l’agent et retire sa redirection. Ne pas lancer deux agents sur le même port ; `--port 18766` permet un autre port local si nécessaire. Ne pas utiliser `adb reverse --remove-all` : cela pourrait affecter d’autres applications.
 

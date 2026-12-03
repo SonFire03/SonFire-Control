@@ -26,6 +26,9 @@
   <string name="shortcuts_note">"التطبيقات المكتشفة على جهاز الكمبيوتر. يؤدي الضغط إلى تشغيل البرنامج في جلسة Linux الخاصة بالوكيل."</string>
   <string name="no_shortcuts">"لم يتم اكتشاف أي اختصارات متوافقة."</string>
   <string name="offline">"الكمبيوتر الشخصي لا يمكن الوصول إليه. تحقق من الكابل والوكيل، ثم أعد الإقران إذا لزم الأمر."</string>
+  <string name="pairing_confirm_title">هل تسمح بالاقتران؟</string>
+  <string name="pairing_confirm_body">وافق فقط إذا كنت قد وصّلت للتو كمبيوترك الموثوق عبر USB وشغّلت SonFire Control.</string>
+  <string name="pairing_confirm_accept">اقتران</string>
   <string name="pairing_invalid">"الاقتران غير صالح. أعد تشغيل الاتصال من الوكيل على جهاز الكمبيوتر الخاص بك."</string>
   <string name="command_failed">"الأمر لم يكن ناجحا. تحقق من الاتصال والأدوات المتوفرة على جهاز الكمبيوتر."</string>
   <string name="command_ok">"تم إرسال الأمر إلى جهاز الكمبيوتر."</string>

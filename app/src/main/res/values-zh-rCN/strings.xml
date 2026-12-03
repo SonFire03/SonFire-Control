@@ -26,6 +26,9 @@
   <string name="shortcuts_note">"Applications detected on the PC.按 会在代理的 Linux 会话中启动该程序。"</string>
   <string name="no_shortcuts">"未检测到兼容的快捷方式。"</string>
   <string name="offline">"电脑无法访问。检查电缆和代理，然后根据需要重新配对。"</string>
+  <string name="pairing_confirm_title">允许配对吗？</string>
+  <string name="pairing_confirm_body">请仅在刚通过 USB 连接可信电脑并启动 SonFire Control 时接受配对。</string>
+  <string name="pairing_confirm_accept">配对</string>
   <string name="pairing_invalid">"配对无效。从 PC 上的代理重新启动连接。"</string>
   <string name="command_failed">"The command was not successful.检查 PC 上的连接和可用工具。"</string>
   <string name="command_ok">"命令发送到 PC。"</string>
