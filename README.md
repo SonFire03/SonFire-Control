@@ -17,7 +17,9 @@ Surveille la machine, ajuste le son et pilote les commandes courantes, depuis un
 
 ## Aperçu
 
-![Écran Contrôle : raccourcis d’applications et commandes multimédias. Les données personnelles sont masquées.](docs/captures/controle.png)
+[![Démo SonFire Control : confirmation de l’appairage USB, puis réglage du volume d’un lecteur fictif.](docs/demo/sonfire-control-demo.gif)](docs/demo/sonfire-control-demo.mp4)
+
+*15 secondes, sans son. La fenêtre d’appairage est isolée et les données affichées sont fictives.* [Version MP4](docs/demo/sonfire-control-demo.mp4)
 
 - **Surveiller** le CPU, la mémoire, le GPU, les disques, le réseau et les capteurs disponibles.
 - **Piloter** le son par application, les commandes multimédias et les actions de session confirmées depuis Android.
@@ -28,7 +30,7 @@ Surveille la machine, ajuste le son et pilote les commandes courantes, depuis un
 
 **Supervision** : [Tableau de bord](docs/captures/apercu.png) · [Disques](docs/captures/disques.png) · [Capteurs](docs/captures/capteurs.png) · [Processus](docs/captures/processus.png)
 
-**Pilotage** : [Commandes système](docs/captures/commandes.png) · [Mixeur audio](docs/captures/mixeur.png)
+**Pilotage** : [Vue Contrôle](docs/captures/controle.png) · [Commandes système](docs/captures/commandes.png) · [Mixeur audio](docs/captures/mixeur.png)
 
 **Suivi** : [Vue Codex](docs/captures/codex.png)
 
