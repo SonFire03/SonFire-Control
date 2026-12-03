@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="160" viewBox="0 0 860 160" role="img" aria-labelledby="title desc">
+  <title id="title">SonFire Control</title>
+  <desc id="desc">Bannière SonFire : une liaison USB relie Android au tableau de bord Linux.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b101e"/><stop offset="1" stop-color="#17213a"/></linearGradient>
+    <linearGradient id="signal"><stop stop-color="#ae9aff"/><stop offset="1" stop-color="#67e8ce"/></linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#a9b5ed" opacity=".11"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="858" height="158" rx="22" fill="url(#bg)" stroke="#394365" stroke-width="2"/>
+  <rect x="2" y="2" width="856" height="156" rx="21" fill="url(#grid)" opacity=".55"/>
+  <path d="M32 30h88" stroke="url(#signal)" stroke-width="3" stroke-linecap="round"/>
+  <text x="34" y="66" fill="#b9acff" font-family="DejaVu Sans,sans-serif" font-size="16" letter-spacing="3">SONFIRE STUDIO</text>
+  <text x="32" y="111" fill="#f3f5ff" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="40">CONTROL</text>
+  <path d="M440 111h63l20-31 18 42 21-62 19 51h42" fill="none" stroke="url(#signal)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="640" y="38" width="158" height="80" rx="12" fill="#10192c" stroke="#a997ff" stroke-width="2"/>
+  <path d="M690 132h59m-30-14v14" fill="none" stroke="#a997ff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M660 99h16l10-17 13 10 13-27 13 17 10-7h38" fill="none" stroke="#67e8ce" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="776" cy="56" r="4" fill="#67e8ce"/>
+</svg>
