@@ -196,3 +196,7 @@ Après l’association Android et adb connect, l’agent peut sélectionner expl
 ./run.sh --serial 192.168.1.22:42893 --port 18766
 ```
 Utilisez l’adresse de connexion actuellement affichée par Android. Le port 18766 évite un conflit avec un autre agent déjà démarré sur le port par défaut. La liaison conserve le tunnel adb reverse et le serveur TLS lié à 127.0.0.1. La sélection automatique reste réservée aux appareils USB. La tablette doit déjà être autorisée et connectée dans adb devices. Le port ADB de la tablette peut changer au prochain démarrage du débogage sans fil.
+
+## Licence
+
+Le code du projet est sous [licence MIT](LICENSE). Les composants tiers conservent leurs licences et leurs mentions dans [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
