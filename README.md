@@ -48,6 +48,14 @@ cd SonFire-Control
 
 Si tu avais installé une APK de développement, la version officielle a une autre signature et ne peut pas la remplacer directement. Consulte les [notes de la release 0.7.0](https://github.com/SonFire03/SonFire-Control/releases/tag/v0.7.0) avant toute désinstallation.
 
+## Compatibilité
+
+| Statut | Ce que cela veut dire |
+| --- | --- |
+| **Pris en charge** | Android 8 ou plus (API 26), PC Linux avec Python 3.10+, OpenSSL et ADB, câble USB de données. |
+| **Testé sur appareil** | Appairage confirmé à l’écran et connexion USB chiffrée établie sur un téléphone Android, avec une variante de test séparée. |
+| **À vérifier sur appareil** | Installation propre de l’APK de distribution, validation sur Android 8 à 12 et essais sur d’autres téléphones et distributions Linux. |
+
 ## Sécurité et téléchargement
 
 L’agent écoute sur la machine locale, sans écouteur réseau ni repli Wi-Fi automatique. L’appairage utilise USB, TLS et un jeton de session ; toute nouvelle paire d’identifiants demande une confirmation sur le téléphone. Le panneau Codex, facultatif, passe par le CLI du PC pour lire les compteurs.
