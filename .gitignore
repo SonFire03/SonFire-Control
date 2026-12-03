@@ -1,0 +1,17 @@
+.gradle/
+build/
+**/build/
+local.properties
+agent/.runtime/
+__pycache__/
+*.pyc
+
+.kotlin/
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.keystore
+*.apk
+*.aab
